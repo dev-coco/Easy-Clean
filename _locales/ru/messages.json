@@ -1,0 +1,83 @@
+{
+  "extDesc": {
+    "message": "Легко очищайте кэш браузера одним щелчком мыши и автоматически очищайте его после закрытия браузера для повышения конфиденциальности и безопасности."
+  },
+  "autoClean": {
+    "message": "Автоматическая очистка после закрытия браузера"
+  },
+  "general": {
+    "message": "Общие"
+  },
+  "advanced": {
+    "message": "Расширенные"
+  },
+  "deleteHistory": {
+    "message": "Удалить историю посещений"
+  },
+  "deleteCache": {
+    "message": "Удалить кэш"
+  },
+  "deleteDownloads": {
+    "message": "Удалить историю загрузок"
+  },
+  "deleteCookies": {
+    "message": "Удалить куки"
+  },
+  "deletePasswords": {
+    "message": "Удалить сохраненные пароли"
+  },
+  "deleteFormData": {
+    "message": "Удалить данные форм"
+  },
+  "deleteFileSystems": {
+    "message": "Удалить файловую систему"
+  },
+  "deleteAppCache": {
+    "message": "Удалить кэш приложений"
+  },
+  "deleteIndexedDB": {
+    "message": "Очистить индексированные базы данных"
+  },
+  "deleteLocalStorage": {
+    "message": "Очистить локальное хранилище"
+  },
+  "deleteWebSQL": {
+    "message": "Удалить базы данных WebSQL"
+  },
+  "deleteServiceWorkers": {
+    "message": "Удалить Service workers"
+  },
+  "removeCookieDomin": {
+    "message": "Удаляемые куки"
+  },
+  "BypassCookieDomin": {
+    "message": "Сохраняемые куки"
+  },
+  "cleanCache": {
+    "message": "Очистить"
+  },
+  "cleaningCache": {
+    "message": "Очистка"
+  },
+  "cleanCacheFinish": {
+    "message": "Готово!"
+  },
+  "moreSettings": {
+    "message": "Настроить"
+  },
+  "closeTab": {
+    "message": "Закрыть"
+  },
+  "tabs": {
+    "message": "Закрыть вкладки"
+  },
+  "newTab": {
+    "message": "Закрыть все вкладки и открыть новую вкладку"
+  },
+  "currentTab": {
+    "message": "Закрыть все вкладки, кроме текущей"
+  },
+  "allTabs": {
+    "message": "Закрыть все вкладки и выйти"
+  }
+}
